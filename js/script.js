@@ -1,3 +1,4 @@
+// fetch gifs from giphy and show them on the page
 console.log("script.js loaded");
 
 const endpoint =
